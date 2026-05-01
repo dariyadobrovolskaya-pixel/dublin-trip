@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dublin Business Trip 2026 — Gen.Travel</title>
+
+<!-- OG tags для красивого превʼю в Slack / Telegram / Notion -->
+<meta property="og:title" content="Dublin · Business Trip 2026">
+<meta property="og:description" content="Google Marketing Live EMEA · 20–21 травня · The Convention Centre Dublin. Маршрут, рейси, готелі — все в одному місці.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+
+<!-- Twitter Card (також підхоплює Slack) -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dublin · Business Trip 2026">
+<meta name="twitter:description" content="Google Marketing Live EMEA · 20–21 травня · The Convention Centre Dublin. Маршрут, рейси, готелі — все в одному місці.">
+
+<!-- Загальний description для пошуку -->
+<meta name="description" content="Google Marketing Live EMEA · 20–21 травня · The Convention Centre Dublin. Маршрут, рейси, готелі — все в одному місці.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --navy:#1D126E;
+  --navy2:#15094A;
+  --navy3:#2A1E8A;
+  --lemon:#EDE8A6;
+  --lemon-d:#C8B850;
+  --black:#040215;
+  --cream:#FFFEF6;
+  --cream2:#F5F3E8;
+}
+
+body{
+  background:var(--cream);
+  color:var(--black);
+  font-family:'Mulish',sans-serif;
+  font-size:15px;
+  line-height:1.7;
+}
+
+/* ── SVG star inline ── */
+.star{display:inline-block;width:1em;height:1em;vertical-align:middle;fill:var(--lemon)}
+.star-sm{width:.7em;height:.7em}
+.star-lg{width:1.4em;height:1.4em}
+
+/* ── HERO ── */
+.hero{
+  background:var(--navy);
+  padding:60px 56px 52px;
+  position:relative;
+  overflow:hidden;
+}
+.hero-constellation{position:absolute;top:0;right:0;width:280px;height:180px;opacity:.9}
+.hero-eyebrow{font-size:10px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--lemon);margin-bottom:16px}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(52px,8vw,88px);color:var(--lemon);font-weight:400;line-height:1;margin-bottom:12px}
+.hero-subtitle{font-family:'Playfair Display',serif;font-size:clamp(16px,2.5vw,22px);font-style:italic;color:var(--cream);margin-bottom:40px}
+.hero-divider{width:260px;height:1px;background:var(--lemon);opacity:.35;margin-bottom:24px;border:none}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{
+  background:var(--navy3);
+  border:1px solid rgba(237,232,166,.4);
+  border-radius:100px;
+  padding:7px 16px;
+  font-size:12px;
+  color:var(--lemon);
+  display:flex;align-items:center;gap:6px;
+}
+.hero-tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:rgba(237,232,166,.6);margin-top:40px}
+
+/* ── SECTION ── */
+.section{padding:52px 56px}
+.section:nth-child(odd){background:var(--cream)}
+.section:nth-child(even){background:var(--navy)}
+
+.section-label{font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px}
+.section-label.light{color:var(--lemon)}
+.section-label.dark{color:var(--navy)}
+
+.section-title{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(26px,4vw,40px);margin-bottom:28px}
+.section-title.light{color:var(--lemon)}
+.section-title.dark{color:var(--navy)}
+
+/* ── ROUTE CARDS ── */
+.cards-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+
+.route-card{
+  background:var(--navy);
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.route-card-accent{height:4px;background:var(--lemon)}
+.route-card-accent.warn{background:var(--lemon-d)}
+.route-card-body{padding:20px 22px;flex:1;display:flex;flex-direction:column}
+.route-badge{
+  width:32px;height:32px;border-radius:50%;background:var(--lemon);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);font-weight:600;
+  margin-bottom:14px;flex-shrink:0;
+}
+.route-badge.warn{background:var(--lemon-d)}
+.route-name{font-family:'Playfair Display',serif;font-size:15px;color:var(--lemon);font-weight:600;margin-bottom:16px}
+.steps{display:flex;flex-direction:column;gap:12px;flex:1}
+.step{display:grid;grid-template-columns:14px 1fr;gap:8px;align-items:start}
+.step-star{margin-top:4px;flex-shrink:0}
+.step-inner{}
+.step-date{font-size:10px;font-weight:700;color:var(--lemon);letter-spacing:.04em;margin-bottom:1px}
+.step-text{font-size:12.5px;color:rgba(255,254,246,.82);line-height:1.5}
+.route-note{
+  margin-top:16px;
+  background:var(--navy2);
+  border:1px solid rgba(237,232,166,.25);
+  border-radius:8px;
+  padding:10px 13px;
+  font-size:11.5px;color:var(--lemon);font-style:italic;
+}
+.route-note.warn{background:#2E1A00;border-color:var(--lemon-d)}
+
+/* ── FLIGHTS TABLE ── */
+.flights-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.flight-col{}
+.flight-col-header{
+  background:var(--lemon);border-radius:8px 8px 0 0;
+  padding:10px 14px;
+  font-family:'Playfair Display',serif;font-size:14px;font-weight:600;color:var(--navy);
+  text-align:center;
+}
+.flight-row{
+  padding:13px 14px;
+  display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:center;
+  border:1px solid rgba(237,232,166,.1);border-top:none;
+}
+.flight-row:nth-child(even){background:rgba(21,9,74,.7)}
+.flight-row:nth-child(odd){background:rgba(26,15,94,.7)}
+.flight-num{
+  width:28px;height:28px;border-radius:50%;background:var(--lemon);
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:var(--navy);flex-shrink:0;
+}
+.flight-info{}
+.flight-date{font-size:11px;font-weight:700;color:var(--lemon);margin-bottom:2px}
+.flight-time{font-size:14px;font-weight:600;color:var(--cream)}
+.flight-note{font-size:10.5px;color:var(--lemon);font-style:italic;margin-top:2px}
+
+/* ── HOTELS ── */
+.hotels-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.hotel-card{
+  background:var(--navy);border-radius:12px;overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.hotel-accent{height:4px;background:var(--lemon)}
+.hotel-accent.apt{background:var(--lemon-d)}
+.hotel-body{padding:18px 20px;flex:1;display:flex;flex-direction:column}
+.hotel-num{
+  width:30px;height:30px;background:var(--lemon);border-radius:6px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:15px;color:var(--navy);font-weight:600;
+  margin-bottom:12px;
+}
+.hotel-num.apt{background:var(--lemon-d)}
+.hotel-name{font-family:'Playfair Display',serif;font-size:15px;color:var(--lemon);font-weight:600;margin-bottom:6px;line-height:1.3}
+.hotel-meta{font-size:11px;color:rgba(237,232,166,.75);margin-bottom:3px}
+.hotel-rating{font-size:11px;color:var(--lemon);font-weight:600;margin-bottom:2px}
+.hotel-link{font-size:10px;color:rgba(237,232,166,.6);text-decoration:none;border-bottom:1px solid rgba(237,232,166,.25);transition:color .2s}
+.hotel-link:hover{color:var(--lemon)}
+.hotel-divider{border:none;border-top:1px dashed rgba(237,232,166,.2);margin:12px 0}
+.hotel-opts{display:flex;flex-direction:column;gap:7px;margin-top:4px}
+.hotel-opt{display:flex;align-items:flex-start;gap:7px;font-size:12px;color:rgba(255,254,246,.8)}
+.hotel-opt svg{flex-shrink:0;margin-top:3px}
+
+/* ── QUESTIONS ── */
+.questions{display:flex;flex-direction:column;gap:12px}
+.question-row{
+  display:grid;grid-template-columns:44px 1fr 1fr;align-items:center;gap:0;
+  background:var(--navy2);
+  border-radius:8px;overflow:hidden;
+  border-left:4px solid var(--lemon);
+}
+.question-num{
+  width:44px;display:flex;align-items:center;justify-content:center;padding:18px 0;
+}
+.q-badge{
+  width:30px;height:30px;border-radius:50%;background:var(--lemon);
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:700;color:var(--navy);
+}
+.question-label{padding:18px 16px 18px 12px;font-size:13.5px;font-weight:600;color:var(--lemon)}
+.question-opts{padding:18px 16px;font-size:13.5px;color:var(--cream)}
+
+.tagline{
+  text-align:center;padding:32px;
+  font-family:'Playfair Display',serif;font-style:italic;
+  font-size:14px;color:rgba(237,232,166,.6);
+  background:var(--navy);
+}
+
+/* responsive */
+@media(max-width:600px){
+  .hero,.section{padding-left:24px;padding-right:24px}
+  .question-row{grid-template-columns:40px 1fr;grid-template-rows:auto auto}
+  .question-opts{grid-column:2;padding-top:0}
+}
+
+/* star svg shorthand */
+svg.s{display:inline-block;vertical-align:middle;flex-shrink:0}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <!-- Constellation SVG top right -->
+  <svg class="hero-constellation" viewBox="0 0 280 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="80" cy="32" r="2" fill="#EDE8A6" opacity=".7"/>
+    <circle cx="112" cy="22" r="2" fill="#EDE8A6" opacity=".7"/>
+    <circle cx="148" cy="44" r="2.5" fill="#EDE8A6"/>
+    <circle cx="182" cy="26" r="2" fill="#EDE8A6" opacity=".7"/>
+    <circle cx="210" cy="56" r="2" fill="#EDE8A6" opacity=".6"/>
+    <circle cx="170" cy="70" r="2" fill="#EDE8A6" opacity=".6"/>
+    <circle cx="140" cy="82" r="2" fill="#EDE8A6" opacity=".5"/>
+    <line x1="82" y1="32" x2="114" y2="22" stroke="#EDE8A6" stroke-width=".6" stroke-dasharray="3 3" opacity=".5"/>
+    <line x1="114" y1="22" x2="150" y2="44" stroke="#EDE8A6" stroke-width=".6" stroke-dasharray="3 3" opacity=".5"/>
+    <line x1="150" y1="44" x2="184" y2="26" stroke="#EDE8A6" stroke-width=".6" stroke-dasharray="3 3" opacity=".5"/>
+    <line x1="150" y1="44" x2="172" y2="70" stroke="#EDE8A6" stroke-width=".6" stroke-dasharray="3 3" opacity=".5"/>
+    <line x1="172" y1="70" x2="142" y2="82" stroke="#EDE8A6" stroke-width=".6" stroke-dasharray="3 3" opacity=".5"/>
+    <!-- 12-point star -->
+    <path d="M240 30 L243 20 L246 30 L256 27 L248 34 L256 41 L246 38 L243 48 L240 38 L230 41 L238 34 L230 27 Z" fill="#EDE8A6"/>
+    <!-- 4-point sparkle -->
+    <path d="M48 90 L50 80 L52 90 L62 92 L52 94 L50 104 L48 94 L38 92 Z" fill="#EDE8A6" opacity=".7"/>
+  </svg>
+
+  <p class="hero-eyebrow">Business Trip · 2026</p>
+  <h1 class="hero-title">Dublin</h1>
+  <p class="hero-subtitle">Google Marketing Live EMEA</p>
+  <hr class="hero-divider">
+  <div class="chips">
+    <div class="chip">
+      <svg width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z"/></svg>
+      20–21 травня 2026
+    </div>
+    <div class="chip">
+      <svg width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z"/></svg>
+      The Convention Centre Dublin
+    </div>
+    <div class="chip">
+      <svg width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z"/></svg>
+      Прибуття 19 · Від'їзд 22/23 травня
+    </div>
+  </div>
+  <p class="hero-tagline">guided by the star ✦</p>
+</div>
+
+<!-- ROUTE OPTIONS -->
+<div class="section" style="background:var(--cream2)">
+  <p class="section-label dark">Маршрут туди</p>
+  <h2 class="section-title dark">Варіанти маршруту</h2>
+  <div class="cards-3">
+
+    <div class="route-card">
+      <div class="route-card-accent"></div>
+      <div class="route-card-body">
+        <div class="route-badge">1</div>
+        <div class="route-name">Київ → Варшава → Дублін</div>
+        <div class="steps">
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">17.05 вечір</div><div class="step-text">Потяг Київ–Варшава (пересадка у Хелмі)</div></div>
+          </div>
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">18.05</div><div class="step-text">Прибуття у Варшаву, ніч у готелі</div></div>
+          </div>
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">19.05 · 10:30</div><div class="step-text">Виліт із Варшави до Дубліна ✈</div></div>
+          </div>
+        </div>
+        <div class="route-note">Є додатковий відпочинок між переїздами</div>
+      </div>
+    </div>
+
+    <div class="route-card">
+      <div class="route-card-accent"></div>
+      <div class="route-card-body">
+        <div class="route-badge">2</div>
+        <div class="route-name">Київ → Краків → Дублін</div>
+        <div class="steps">
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">18.05 ніч</div><div class="step-text">Нічний потяг Київ–Краків (пересадка у Перемишлі о 05:00)</div></div>
+          </div>
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">19.05 · 18:50</div><div class="step-text">Виліт із Кракова до Дубліна ✈</div></div>
+          </div>
+        </div>
+        <div class="route-note">Коротша дорога, але без відпочинку між переїздами</div>
+      </div>
+    </div>
+
+    <div class="route-card">
+      <div class="route-card-accent warn"></div>
+      <div class="route-card-body">
+        <div class="route-badge warn">3</div>
+        <div class="route-name">Київ → Кишинів → Дублін</div>
+        <div class="steps">
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">18.05 ніч</div><div class="step-text">Нічний потяг Київ–Кишинів</div></div>
+          </div>
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">19.05 · 12:00</div><div class="step-text">Прибуття у Кишинів</div></div>
+          </div>
+          <div class="step">
+            <svg class="step-star s" width="11" height="11" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>
+            <div class="step-inner"><div class="step-date">19.05 · 20:20</div><div class="step-text">Виліт до Дубліна ✈</div></div>
+          </div>
+        </div>
+        <div class="route-note warn">⚠ Перевірити дозвіл виїзду через Молдову + квитки наразі відсутні</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- RETURN FLIGHTS -->
+<div class="section" style="background:var(--navy)">
+  <p class="section-label light">Зворотній рейс</p>
+  <h2 class="section-title light">Варіанти зворотніх рейсів</h2>
+  <div class="flights-grid">
+
+    <div class="flight-col">
+      <div class="flight-col-header">Дублін → Краків</div>
+      <div class="flight-row">
+        <div class="flight-num">1</div>
+        <div class="flight-info"><div class="flight-date">22.05</div><div class="flight-time">18:10 → 22:00</div><div class="flight-note">Ніч у Кракові</div></div>
+      </div>
+      <div class="flight-row">
+        <div class="flight-num">2</div>
+        <div class="flight-info"><div class="flight-date">23.05</div><div class="flight-time">09:30 → 13:20</div></div>
+      </div>
+      <div class="flight-row">
+        <div class="flight-num">3</div>
+        <div class="flight-info"><div class="flight-date">23.05</div><div class="flight-time">21:00 → 00:50</div><div class="flight-note">Ніч у Кракові</div></div>
+      </div>
+    </div>
+
+    <div class="flight-col">
+      <div class="flight-col-header">Дублін → Варшава</div>
+      <div class="flight-row">
+        <div class="flight-num">4</div>
+        <div class="flight-info"><div class="flight-date">22.05</div><div class="flight-time">20:10 → 23:55</div><div class="flight-note">Ніч у готелі</div></div>
+      </div>
+      <div class="flight-row">
+        <div class="flight-num">5</div>
+        <div class="flight-info"><div class="flight-date">23.05</div><div class="flight-time">21:00 → 00:45</div><div class="flight-note">Ніч у готелі</div></div>
+      </div>
+    </div>
+
+    <div class="flight-col">
+      <div class="flight-col-header">Дублін → Кишинів</div>
+      <div class="flight-row">
+        <div class="flight-num">6</div>
+        <div class="flight-info"><div class="flight-date">22.05</div><div class="flight-time">23:30 → 04:50+1</div><div class="flight-note">Зворотній потяг ввечері</div></div>
+      </div>
+      <div class="flight-row">
+        <div class="flight-num">7</div>
+        <div class="flight-info"><div class="flight-date">23.05</div><div class="flight-time">23:20 → 05:00+1</div><div class="flight-note">Зворотній потяг ввечері</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- HOTELS -->
+<div class="section" style="background:var(--cream2)">
+  <p class="section-label dark">Проживання</p>
+  <h2 class="section-title dark">Готелі та апартаменти</h2>
+  <div class="hotels-grid">
+
+    <div class="hotel-card">
+      <div class="hotel-accent"></div>
+      <div class="hotel-body">
+        <div class="hotel-num">1</div>
+        <div class="hotel-name">Moxy Dublin Docklands</div>
+        <div class="hotel-rating">★ 8.7 Booking</div>
+        <div class="hotel-meta">🚗 7 хв до Convention Centre</div>
+        <a href="https://www.booking.com/hotel/ie/moxy-dublin-docklands.html" target="_blank" class="hotel-link">booking.com/hotel/ie/moxy-dublin-docklands</a>
+        <hr class="hotel-divider">
+        <div class="hotel-opts">
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>1 Twin + 2 Double номери</div>
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>АБО 4 окремі номери</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-accent"></div>
+      <div class="hotel-body">
+        <div class="hotel-num">2</div>
+        <div class="hotel-name">Home2 Suites by Hilton Dublin City Centre</div>
+        <div class="hotel-rating">Новий на Booking ★</div>
+        <div class="hotel-meta">🚗 11 хв до Convention Centre</div>
+        <a href="https://www.booking.com/hotel/ie/home2-suites-by-hilton-dublin-city-centre.html" target="_blank" class="hotel-link">booking.com/hotel/ie/home2-suites-dublin</a>
+        <hr class="hotel-divider">
+        <div class="hotel-opts">
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>1 номер Double + диван-ліжко</div>
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>АБО 4 окремі номери</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-accent"></div>
+      <div class="hotel-body">
+        <div class="hotel-num">3</div>
+        <div class="hotel-name">Gardiner Lodge</div>
+        <div class="hotel-rating">★ 8.4 Booking</div>
+        <div class="hotel-meta">🚗 7 хв до Convention Centre</div>
+        <a href="https://www.booking.com/hotel/ie/gardiner-lodge.html" target="_blank" class="hotel-link">booking.com/hotel/ie/gardiner-lodge</a>
+        <hr class="hotel-divider">
+        <div class="hotel-opts">
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>1 Triple номер (окремі ліжка)</div>
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>+ 1 окремий номер</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <div class="hotel-accent apt"></div>
+      <div class="hotel-body">
+        <div class="hotel-num apt">4</div>
+        <div class="hotel-name">Апартаменти (Airbnb)</div>
+        <div class="hotel-rating" style="color:var(--lemon-d)">2 варіанти</div>
+        <div class="hotel-meta">Дублін Сіті</div>
+        <div style="display:flex;flex-direction:column;gap:3px;margin-bottom:4px">
+          <a href="https://www.airbnb.ru/rooms/44049628?adults=4&check_in=2026-05-19&check_out=2026-05-22" target="_blank" class="hotel-link">Airbnb · Варіант 1</a>
+          <a href="https://www.airbnb.ru/rooms/1496772363767228891?adults=4&check_in=2026-05-19&check_out=2026-05-22" target="_blank" class="hotel-link">Airbnb · Варіант 2</a>
+        </div>
+        <hr class="hotel-divider">
+        <div class="hotel-opts">
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>Варіант 1 — Airbnb</div>
+          <div class="hotel-opt"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#EDE8A6"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>Варіант 2 — Airbnb</div>
+          <div class="hotel-opt" style="color:var(--lemon-d)"><svg class="s" width="10" height="10" viewBox="0 0 20 20" fill="#C8B850"><path d="M10 0l1.8 6.2H18l-5 3.8 1.8 6-5-3.8-5 3.8 1.8-6-5-3.8h6.2z"/></svg>⚠ Лише 3 двоспальних ліжка</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- QUESTIONS -->
+<div class="section" style="background:var(--navy)">
+  <p class="section-label light">Голосування</p>
+  <h2 class="section-title light">Що потрібно погодити</h2>
+  <div class="questions">
+    <div class="question-row">
+      <div class="question-num"><div class="q-badge">1</div></div>
+      <div class="question-label">Який маршрут туди?</div>
+      <div class="question-opts">Варшава &nbsp;/&nbsp; Краків &nbsp;/&nbsp; Кишинів</div>
+    </div>
+    <div class="question-row" style="background:var(--navy3)">
+      <div class="question-num"><div class="q-badge">2</div></div>
+      <div class="question-label">Коли повертаємось?</div>
+      <div class="question-opts">22 або 23 травня</div>
+    </div>
+    <div class="question-row">
+      <div class="question-num"><div class="q-badge">3</div></div>
+      <div class="question-label">Куди летимо назад?</div>
+      <div class="question-opts">Краків &nbsp;/&nbsp; Варшава &nbsp;/&nbsp; Кишинів</div>
+    </div>
+    <div class="question-row" style="background:var(--navy3)">
+      <div class="question-num"><div class="q-badge">4</div></div>
+      <div class="question-label">Яке проживання?</div>
+      <div class="question-opts">Готель 1 &nbsp;/&nbsp; 2 &nbsp;/&nbsp; 3 &nbsp;/&nbsp; Апартаменти</div>
+    </div>
+  </div>
+</div>
+
+<div class="tagline">guided by the star &nbsp;✦</div>
+
+</body>
+</html>
